@@ -1,0 +1,1 @@
+print ("Welcome to Day 2 of the Python Bootcamp!")
