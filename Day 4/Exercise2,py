@@ -1,0 +1,14 @@
+chatbot_users = {"U001", "U002", "U003", "U004", "U005"}
+image_gen_users = {"U003", "U005", "U006", "U007"}
+
+#task1
+set_intersection = chatbot_users.intersection(image_gen_users)
+print(set_intersection)  # Output: {'U003', 'U005'}
+
+#task2
+set_peggunan_chatbot = chatbot_users - image_gen_users
+print(set_peggunan_chatbot)  # Output: {'U001', 'U002', 'U004'}
+
+#task3
+union_users = chatbot_users.union(image_gen_users)
+print(len(union_users))  # Output: 7
